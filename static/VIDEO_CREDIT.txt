@@ -1,0 +1,7 @@
+Bundled Indian road clip: ROAD SURFACE/Road Surface Video/Video (5).mp4
+Dataset: Dataset of Unpaved and Paved Road Surface with Seasons (Version 2), Mendeley Data, DOI: 10.17632/tj2m7zz4rg.2
+Authors: Sonali Bhutad and Kailas Patil (2022), Vishwakarma University.
+Source: https://data.mendeley.com/datasets/tj2m7zz4rg/2
+The dataset authors report that the road images and videos were captured in Nashik and Mumbai, India.
+License: Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+This clip was extracted from the dataset archive and bundled without modification. The rest of the 5.6 GB archive is not included.

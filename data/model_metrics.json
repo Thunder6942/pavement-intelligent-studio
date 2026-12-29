@@ -1,0 +1,28 @@
+{
+  "model": "YOLOv8n fine-tuned detector",
+  "dataset": "A Curated RGB Dataset for Real-Time Road Damage Detection using YOLO, Mendeley Data V1",
+  "dataset_doi": "10.17632/s3k75x9zf4.1",
+  "dataset_license": "CC BY 4.0",
+  "dataset_source": "https://data.mendeley.com/datasets/s3k75x9zf4/1",
+  "training_images": 914,
+  "validation_images": 161,
+  "classes": [
+    "crack",
+    "pothole",
+    "surface erosion"
+  ],
+  "epochs_requested": 3,
+  "fine_tune_epochs_this_run": 3,
+  "total_fine_tune_epochs": 6,
+  "initialization": "previous best local checkpoint",
+  "image_size": 320,
+  "validation_precision": 0.5407,
+  "validation_recall": 0.5396,
+  "validation_map50": 0.5407,
+  "validation_map50_95": 0.2446,
+  "validation_accuracy": 0.5407,
+  "retained_existing_checkpoint": false,
+  "evaluation_split": "held-out validation split supplied with dataset",
+  "limitations": "Dataset metrics are not a guarantee of field performance on other cameras, regions, or conditions.",
+  "checkpoint": "data\\road_damage_yolo.pt"
+}

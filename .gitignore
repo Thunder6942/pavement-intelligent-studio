@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.py[cod]
+data/*.sqlite3*
+data/generated/
+data/server.pid
+
+data/training_runs/
+data/mendeley_download/
+yolov8n.pt
